@@ -15,6 +15,7 @@ Argument | Type | Description
 
 # Examples
 
+See [examples page](https://samiare.github.io/whitewater-player).
 
 ##### Basic example
 
