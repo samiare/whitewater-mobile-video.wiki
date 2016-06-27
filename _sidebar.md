@@ -1,33 +1,30 @@
-**Table of contents**
+**[Introduction](Home)**
 
-**[Home](Home)**
+**Whitewater Player**  
+**[Initialization](Initialization)**  
+[Arguments](Initialization#arguments)  
+[Options](Initialization#options)  
+[Compatibility](Initialization#checking-support)
+[Example Code](Initialization#example)
 
-___
+**[Player API](Player API)**  
+[Methods](Player API#methods)  
+[Properties](Player API#properties)
 
-**[Usage](Usage)**
+**[Canvas](Canvas)**   
+[Events](Canvas#events)  
+[Attributes](Canvas#attributes)  
+[Controlling Playback](Canvas#controlling-playback)
 
-- [Arguments](Usage#arguments)
-- [Examples](Usage#examples)
-- [Compatibility](Usage#checking-compatibility)
 
-**[Canvas Element](Canvas Element)**
+**Extras**  
+**[How It Works](How It Works)**  
+[A Brief Explanation](How It Works#a-brief-explanation)  
+[Output](How It Works#output)
 
-- [Functions](Canvas Element#functions)
-- [Events](Canvas Element#events) 
-- [Attributes](Canvas Element#attributes) 
-
-**[Whitewater](Whitewater)**
-
-- [Arguments](Whitewater#arguments)
-- [Options](Whitewater#options)
-- [Methods](Whitewater#methods)
-- [Members](Whitewater#members)
-- [Class Attributes](Whitewater#class-attributes)
-
-___
-
-**[Appendix](Appendix)**
-
-- [How the Encoder Works](Appendix#how-the-encoder-works)
-- [Video File Structure](Appendix#video-file-structure)
-- [History](Appendix#history)
+**[Glossary](Glossary)**  
+[Blocks](Glossary#blocks)  
+[Blocksize](Glossary#blocksize)  
+[Diffmaps](Glossary#diffmaps)  
+[Manifest](Glossary#manifest)  
+[Root-Mean-Square](Glossary#root-mean-square)
