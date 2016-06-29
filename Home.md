@@ -1,38 +1,59 @@
-# Introduction
+```javascript
+var video = new Whitewater(canvas, source [, options]);
+```
 
-Whitewater is a solution to some of the limitations of mobile HTML5 video, including lack of inline playback and hit-or-miss implementation of HTML5 Video's Javascript API. It consists of two parts.
+# Arguments
 
-1. **[Whitewater Encoder](https://github.com/samiare/whitewater-encoder)**
-   
-   A command line tool and Python module that encodes videos into a bundle of files that can be read by the player to recrate video in an HTML `<canvas>` tag.
-
-2. **[Whitewater Player](https://github.com/samiare/whitewater-player)**
-   
-   A Javascript library for playing videos prepared by encoder (standard video formats will not work). It offer a flexible API with playback methods, data about the current video and events.
-
-
-# Features and Limitations
-
-## 😀
-
-- **Can** play, pause and stop video on mobile
-- **Can** slow down video
-- **Can** expose DOM events for developer use
-- **Can** encode videos with various compression settings
-- **Can** be used as a Python module in your own programs
-
-## 😞
-
-- **Cannot** seek to arbitrary points within a video
-- **Cannot** play in reverse
-- **Cannot** play audio
+Argument | Type | Description
+-------- | :--: | -----------
+`canvas` | `element` | A reference to the `<canvas>` element that will serve as the player.
+`source` | `string` | A path to the video source.
+`options` | `object` (optional) | An object of key/value pairs containing player options.
 
 
-# Project Links
+# Options
 
-- [Example site](https://samiare.github.io/whitewater-player)
-- [Whitewater Encoder on GitHub](https://github.com/samiare/whitewater-encoder)
-- [Whitewater Encoder on PyPI](https://pypi.python.org/pypi/whitewater)
-- [Whitewater Encoder documentation](https://github.com/samiare/whitewater-encoder/wiki)
-- [Whitewater Player on GitHub](https://github.com/samiare/whitewater-player)
-- [Whitewater Player documentation](https://github.com/samiare/whitewater-player/wiki)
+Option | Type | Default | Description
+------ | :--: | :-----: | -----------
+`loop` | `bool` | `false` | If set to `true`, the video will start over from the beginning when it reaches the end.
+`autoplay` | `bool` | `false` | If set to `true`, the video will automatically play once it's assets are loaded.
+`controls` | `bool`/`element` | `false` | When set to `true`, clicking on the `<canvas>` will play/pause the video. Optionally, `controls` can be set to an `HTML` element to use that element as the play/pause control.
+`speed` | `float` (between `0.0` and `1.0`) | `1.0` | Allows you to slow the video down by the given amount (`0.5` = half speed).
+
+
+# Checking Support
+
+## `Whitewater.supported`
+
+A boolean value set to `true` if your browser supports `Whitewater()` and `false` otherwise.
+
+```javascript
+if (Whitewater.supported) {
+	// initialize a video
+} else {
+	// fallback to something else
+}
+```
+
+
+# Example
+
+[See more examples in action](https://samiare.github.io/whitewater-player).
+
+```html
+<canvas id="video"></canvas>
+<div id="button"></div>
+
+<script>
+	var canvas = document.getElementById('video');
+	var button = document.getElementById('button');
+	var source = 'path/to/video/';
+	var options = {
+    	autoplay: true,
+    	loop: true,
+    	controls: button
+	};
+
+	var video = new Whitewater(canvas, source, options);
+</script>
+```

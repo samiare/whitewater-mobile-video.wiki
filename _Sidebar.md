@@ -1,11 +1,9 @@
-**[Introduction](Home)**
-
 **Whitewater Player**  
-**[Initialization](Initialization)**  
-[Arguments](Initialization#arguments)  
-[Options](Initialization#options)  
-[Compatibility](Initialization#checking-support)
-[Example Code](Initialization#example)
+**[Initialization](Home)**  
+[Arguments](Home#arguments)  
+[Options](Home#options)  
+[Compatibility](Home#checking-support)  
+[Example Code](Home#example)
 
 **[Player API](Player API)**  
 [Methods](Player API#methods)  
@@ -16,15 +14,4 @@
 [Attributes](Canvas#attributes)  
 [Controlling Playback](Canvas#controlling-playback)
 
-
-**Extras**  
-**[How It Works](How It Works)**  
-[A Brief Explanation](How It Works#a-brief-explanation)  
-[Output](How It Works#output)
-
-**[Glossary](Glossary)**  
-[Blocks](Glossary#blocks)  
-[Blocksize](Glossary#blocksize)  
-[Diffmaps](Glossary#diffmaps)  
-[Manifest](Glossary#manifest)  
-[Root-Mean-Square](Glossary#root-mean-square)
+→ [Learn about encoding videos](https://www.github.com/samiare/whitewater-encoder/wiki)
