@@ -14,4 +14,5 @@
 [Attributes](Canvas#attributes)  
 [Controlling Playback](Canvas#controlling-playback)
 
-→ [Learn about encoding videos](https://www.github.com/samiare/whitewater-encoder/wiki)
+→ [Visit the homepage](https://samiare.github.io/whitewater-mobile-video/)  
+→ [Learn about the encoder](https://www.github.com/samiare/whitewater-encoder/)

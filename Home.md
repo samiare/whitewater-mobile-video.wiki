@@ -38,7 +38,7 @@ if (Whitewater.supported) {
 
 # Example
 
-[See more examples in action](https://samiare.github.io/whitewater-player).
+[See more examples in action](https://samiare.github.io/whitewater-mobile-video/).
 
 ```html
 <canvas id="video"></canvas>
