@@ -35,7 +35,7 @@ video.addEventListener('whitewaterpause', function(event) {
 
 Attribute | Description
 --------- | -----------
-`data-state` | The state of the video represented by one of `"loading"`, `"ready"`, `"playing"`, `"paused"` or `"ended"`, explained [here](Player API#possible-valuse-of-state).
+`data-state` | The state of the video represented by one of `"loading"`, `"ready"`, `"playing"`, `"paused"` or `"ended"`, explained [here](Player API#possible-values-of-state).
 
 
 # Controlling Playback
